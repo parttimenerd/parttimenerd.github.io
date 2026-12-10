@@ -133,6 +133,7 @@ jobs:
           git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/parttimenerd/parttimenerd.git" profile-readme
           cp $GITHUB_WORKSPACE/docs/profile-README.md profile-readme/README.md
           cd profile-readme
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/parttimenerd/parttimenerd.git"
           git diff --quiet README.md || (
             git config user.email "actions@github.com"
             git config user.name "github-actions"
