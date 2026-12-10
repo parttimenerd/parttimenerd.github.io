@@ -33,7 +33,7 @@
     "hprof-redact": {
       "version": "0.3.0",
       "date": "2026-06-24",
-      "changelog": ""
+      "changelog": "New `diagnose` subcommand: single-pass HPROF analysis reporting file metadata, \u00b7 `diagnose --json` flag for machine-readable output \u00b7 `diagnose --histogram` flag: full per-class histogram sorted by on-disk bytes, \u00b7 `diagnose --compact-headers` flag for JDK 25+ compact object headers (JEP 519, \u00b7 Diagnostic summary section at the top of the text report: file size, heap estimate, \u00b7 Size attribution breakdown: on-disk bytes by category plus estimated runtime heap \u00b7 Per-instance HPROF framing overhead tracking: net file-only overhead per object = \u00b7 OBJ_ARRAY compressed-reference expansion tracki\u2026"
     },
     "jhserr": {
       "version": "0.1.0",
@@ -42,21 +42,21 @@
     },
     "execjar": {
       "version": "0.1.2",
-      "date": "2026-08-25",
-      "changelog": ""
+      "date": "2026-08-12",
+      "changelog": "Correct ZIP/ZIP64 internal offsets after prepending the launcher script, fixing ZIP64 archives and strict readers (e.g. OpenJDK `java`/`jar`) that follow absolute offsets rather than scanning for signatures ([#1](https://github.com/parttimenerd/execjar/issues/1)) \u00b7 `execjar.jar` - Executable JAR file (requires Java 11+) \u00b7 `execjar` - Standalone launcher script (Unix/Linux/macOS)"
     },
     "test-order": {
       "version": "0.1.1",
       "date": "2026-10-19",
-      "changelog": ""
+      "changelog": "chore(deps): bump the maven-minor-and-patch group across 1 directory with 19 updates by @dependabot[bot] in https://github.com/parttimenerd/test-order/pull/50 \u00b7 chore(deps): bump gradle-wrapper from 9.6.1 to 9.7.0 in /test-order-gradle-plugin by @dependabot[bot] in https://github.com/parttimenerd/test-order/pull/49 \u00b7 chore(deps): bump gradle/actions from 6 to 6.2.0 by @dependabot[bot] in https://github.com/parttimenerd/test-order/pull/47 \u00b7 chore(deps): bump @docusaurus/theme-mermaid from 3.10.1 to 3.10.2 in /website by @dependabot[bot] in https://github.com/parttimenerd/test-order/pull/46 \u00b7\u2026"
     },
     "jthreaddump": {
       "version": "0.5.8",
       "date": "2026-01-28",
-      "changelog": ""
+      "changelog": "Support running with Java 17 (still requires Java 21 for building and testing)"
     },
     "lambda-stringer": {
-      "version": "0.2",
+      "version": "0.2.1-63c2bc3",
       "date": "2026-09-28",
       "changelog": ""
     }
