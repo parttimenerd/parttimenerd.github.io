@@ -1,19 +1,19 @@
 {
   "entries": {
     "femtolz4": {
-      "version": "0.2.1",
+      "version": "0.2.2",
       "date": "2026-08-25",
       "changelog": ""
     },
     "femtocli": {
       "version": "0.4.4",
-      "date": "2026-07-30",
+      "date": "2026-08-03",
       "changelog": ""
     },
     "femtojson": {
       "version": "0.4.2",
       "date": "2026-04-10",
-      "changelog": "Reject trailing content after a valid JSON value in `JSONParser.parse()` (e.g. `\"123 456\"`, `\"{} {}\"`) \u00b7 Reject leading zeros in JSON numbers per RFC 8259 \u00a76 (e.g. `01`, `007`, `-00`) \u00b7 Reject lone low surrogate escape sequences (`\\uDC00`\u2013`\\uDFFF`) that are not preceded by a high surrogate"
+      "changelog": ""
     },
     "femtoschema": {
       "version": "0.1.2",
